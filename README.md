@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦉 Sova
+# 😺 Cat-cop
 
 ### Self-hosting · Python · Linux · Home Automation
 
@@ -25,6 +25,8 @@ Minecraft-серверы, локальные LLM и кучу Telegram-ботов
 
 | Проект | Что это | Стек |
 |---|---|---|
+| 🔌 **[Plugins-pwnagotchi](https://github.com/Cat-cop/Plugins-pwnagotchi)** | Мои плагины для Pwnagotchi на Raspberry Pi | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
+| 🎮 **[OpenTTD-3DS-Next](https://github.com/Cat-cop/OpenTTD-3DS-Next)** | Экспериментальный порт OpenTTD 15.3 для Nintendo 3DS и 2DS | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) |
 | 🤖 **Forum Guard Bot** | Telegram-бот для модерации форум-чата и каналов: анкеты для входа, антиспам, баны, статистика и профили | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
 | 📅 **Schedule Bot** | Telegram-бот с расписанием учебного повидения | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
 | 🐦 **Twitter Bot** | Загрузка медиа из постов и отправка их в Telegram | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
